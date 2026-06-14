@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcom to Honda Scoopy</title>
+    <link href="../css/Style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="col-7">
+
+            <style>
+                @font-face {
+                    font-family: ubuntu;
+                    src: url("../fonts/Ubuntu-Regular.ttf");
+                }
+                h1{
+                    font-size: 40px;
+                    color: rgb(255, 0, 153);
+                    font-family: ubuntu;
+                }
+            </style>
+           <center><h1>Welcome to Honda Scoopy</h1></center>
+            <h2>
+                <input type="text" id="productSearch" placeholder="Search products..." style="padding:8px; width:250px; color:rgba(100, 7, 102, 0.987);">
+            </h2>
+            <div class="product-list"></div>
+        </div>
+        <div class="col-5">
+            <div class="cart">
+                <h2>Cart</h2>
+               
+                <div style="margin-bottom: 15px;">
+                    <button class="btn btn-outline-primary" onclick="saveCartManually()"> Save Cart</button>
+                    <button class="btn btn-outline-primary" onclick="loadCartManually()"> Load Cart</button>
+                    <button class="btn btn-outline-primary" onclick="completeSale()" style="background:#7e0edb; color:rgb(255, 253, 249);"> Print Receipt</button>
+                </div>
+                <table class="table" id="cart">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Action</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody class="cart-items"></tbody>
+                </table>
+                <p>Total: $<span class="cart-total">0.00</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../javascript/honda.js"></script>
+</body>
+</html>
